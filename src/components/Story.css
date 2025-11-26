@@ -1,0 +1,27 @@
+.story-container {
+  padding: 5rem 1rem;
+}
+
+.story-section {
+  margin-bottom: 10rem;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.story-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.story-section h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.story-section p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
